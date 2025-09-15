@@ -1,4 +1,4 @@
-# 🎥 Videocube - YouTube Clone
+# 🎥 VidTube - YouTube Clone
 
 Videocube is a **YouTube-inspired web app** built with HTML, CSS, and JavaScript.  
 It features a modern layout, video cards, sidebar navigation, and responsive design.
